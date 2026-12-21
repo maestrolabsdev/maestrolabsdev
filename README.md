@@ -39,16 +39,13 @@
 | 🏒 [Park & Puck: Air Hockey](https://play.google.com/store/apps/details?id=com.maestrolabs.airhockey) <br> <a href="https://play.google.com/store/apps/details?id=com.maestrolabs.airhockey"><img src="https://img.shields.io/badge/Google_Play-live-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> | Fast arcade air hockey for phones and parked Android Auto: CPU opponent with three difficulty levels, local two-player, Arcade mode with power-ups and black holes, seven rinks, Play Games leaderboard, nine languages. No ads |
 | 🟣 [Gravity Blob](https://play.google.com/store/apps/details?id=com.maestrolabs.gravityblob) <br> <a href="https://play.google.com/store/apps/details?id=com.maestrolabs.gravityblob"><img src="https://img.shields.io/badge/Google_Play-live-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> | 2D arcade platformer: flip gravity between floor and ceiling to dodge spikes and saws. 16 handcrafted levels, endless mode and the chaotic Glitch Run. Playable on the car screen while parked |
 | 👾 [Monster Waves](https://play.google.com/store/apps/details?id=com.maestrolabs.monsterwaves) <br> <a href="https://play.google.com/store/apps/details?id=com.maestrolabs.monsterwaves"><img src="https://img.shields.io/badge/Google_Play-live-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> | Survive endless waves of monsters with dashes, crits and kill streaks. Level up, upgrade your sword and armor, take on the bosses |
+| 🚢 [Fleet Admiral](https://play.google.com/store/apps/details?id=com.maestrolabs.fleetadmiral) <br> <a href="[https://play.google.com/store/apps/details?id=com.maestrolabs.airhockey](https://play.google.com/store/apps/details?id=com.maestrolabs.fleetadmiral)"><img src="https://img.shields.io/badge/Google_Play-live-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a> | ⚓ Naval battle for phone and parked Android Auto: take on the CPU and rise from sailor to admiral |
+
 
 ### 🌐 Play in your browser
 | Game | What it is |
 |---|---|
 | 🚓 [City Chase](https://maestrodevlabs.itch.io/city-chase) <br> <a href="https://maestrodevlabs.itch.io/city-chase"><img src="https://img.shields.io/badge/itch.io-play_in_browser-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" /></a> | Racing game: dodge the police, grab coins to raise your score and see how long you can survive. Runs in the browser |
-
-### ⚓ Coming soon
-| App | What it is |
-|---|---|
-| 🚢 Fleet Admiral | Naval battle for phone and parked Android Auto: take on the CPU and rise from sailor to admiral |
 
 ---
 
